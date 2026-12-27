@@ -1,5 +1,4 @@
 import React, { useState } from "react"
-import SearchBar from "./SearchBar.js"
 import Select from "react-select"
 
 import "../styling/menu.css"
@@ -72,31 +71,6 @@ export function Dropdown({
         onChange={onChange}
         options={options}
       />
-    </div>
-  )
-}
-export default function Menu({ title, searchFunction, clearSearch }) {
-  const [searching, setSearching] = useState(false)
-
-  function closeSearch() {
-    clearSearch()
-
-    setSearching(false)
-  }
-
-  return (
-    <div className={`menuContainer ${searching ? "isSearching" : ""}`}>
-      <div className="menuToolbar">
-        <h1 className="menuOptions">{title}</h1>
-        <div className="menuSearch">
-          <SearchBar
-            isOpen={searching}
-            openSearch={() => setSearching(true)}
-            searchFunction={searchFunction}
-            clearSearch={closeSearch}
-          />
-        </div>
-      </div>
     </div>
   )
 }

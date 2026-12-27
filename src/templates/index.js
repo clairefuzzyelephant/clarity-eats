@@ -1,37 +1,20 @@
-import getSearchResults from "./searchPosts"
-import React, { useState } from "react"
+import React from "react"
 import { graphql } from "gatsby"
 import "../styling/index.css"
 
 import Journal from "./Journal"
 import JournalLayout from "./JournalLayout"
-import Menu from "./Menu.js"
-import SearchResults from "./SearchResults"
 import { Helmet } from "react-helmet"
 
 export default function Home({ data, pageContext }) {
   const { blog } = data
 
-  const [results, setResults] = useState([])
-  const [searchQuery, setSearchQuery] = useState("")
-  const [searchQueryLabel, setSearchQueryLabel] = useState("")
-
-  function search(query, queryLabel = null) {
-    query = query.trim()
-    let res
-    res = getSearchResults(query)
-    setResults(res)
-    setSearchQuery(query)
-    if (queryLabel) {
-      setSearchQueryLabel(queryLabel)
-    } else {
-      setSearchQueryLabel(null)
-    }
-  }
-  function clearSearch() {
-    setSearchQuery("")
-    setResults([])
-  }
+  const { month, currentPage } = pageContext
+  const title = month
+    ? month.slice(0, -4) + " " + month.slice(-4)
+    : currentPage === 1
+    ? null
+    : "earlier posts"
 
   return (
     <div>
@@ -40,28 +23,8 @@ export default function Home({ data, pageContext }) {
         <title>clarity eats</title>
       </Helmet>
       <JournalLayout>
-        <Menu
-          title={
-            pageContext.month
-              ? pageContext.month.slice(0, -4) +
-                " " +
-                pageContext.month.slice(-4)
-              : pageContext.currentPage === 1
-              ? "recent explorations"
-              : "earlier posts"
-          }
-          searchFunction={search}
-          clearSearch={clearSearch}
-        />
-        {searchQuery.length > 0 ? (
-          <SearchResults
-            results={results}
-            searchQuery={searchQuery}
-            queryLabel={searchQueryLabel}
-          />
-        ) : (
-          <Journal data={blog.posts} context={pageContext} />
-        )}
+        {title && <h1 className="feedHeading">{title}</h1>}
+        <Journal data={blog.posts} context={pageContext} />
       </JournalLayout>
     </div>
   )

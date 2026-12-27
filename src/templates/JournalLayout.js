@@ -1,6 +1,8 @@
 import React, { useEffect, useRef, useState } from "react"
 import { graphql, useStaticQuery } from "gatsby"
 import { Header, Socials } from "./Journal"
+import SearchResults from "./SearchResults"
+import getSearchResults from "./searchPosts"
 import Subscribe from "./Subscribe"
 import { MobileActions, MobileFooter } from "./MobileNav"
 import "./../styling/mobile-nav.css"
@@ -27,6 +29,20 @@ export default function JournalLayout({ children }) {
       }
     }
   `)
+  const [searching, setSearching] = useState(false)
+  const [matches, setMatches] = useState(null)
+  function closeSearch() {
+    setSearching(false)
+    setMatches(null)
+  }
+  useEffect(() => {
+    const mobile = window.matchMedia("(max-width: 720px)")
+    function resize() {
+      if (mobile.matches) closeSearch()
+    }
+    mobile.addEventListener("change", resize)
+    return () => mobile.removeEventListener("change", resize)
+  }, [])
   const [subscribed, setSubscribed] = useState(false)
   const dialog = useRef(null)
   const mobileMenu = useRef(null)
@@ -53,6 +69,17 @@ export default function JournalLayout({ children }) {
   return (
     <div className="journal" id="journal-top" tabIndex={-1}>
       <Header
+        search={{
+          open: searching,
+          start: () => setSearching(true),
+          close: closeSearch,
+          submit: (value) => {
+            const query = value.trim()
+            setMatches(
+              query ? { query, results: getSearchResults(query) } : null
+            )
+          },
+        }}
         site={site}
         image={image}
         months={months}
@@ -103,7 +130,20 @@ export default function JournalLayout({ children }) {
           </button>
         </div>
       </dialog>
-      <main>{children}</main>
+      <main>
+        {matches && (
+          <section aria-live="polite">
+            <h1 className="feedHeading">
+              search results for “{matches.query}”
+            </h1>
+            <SearchResults
+              results={matches.results}
+              searchQuery={matches.query}
+            />
+          </section>
+        )}
+        <div hidden={Boolean(matches)}>{children}</div>
+      </main>
       <footer className="postcard" id="updates">
         <div className="postcardSeal">
           <img src={image.publicURL} alt="" />

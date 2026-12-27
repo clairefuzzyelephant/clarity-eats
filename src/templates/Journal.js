@@ -1,11 +1,12 @@
 import React, { useState } from "react"
 import { Link, navigate } from "gatsby"
 import { AiOutlineInstagram, AiOutlineYoutube } from "react-icons/ai"
+import SearchBar from "./SearchBar"
 import { Dropdown } from "./Menu"
 import coast from "./coast.svg"
 import "../styling/journal.css"
 
-export function Header({ site, image, months, onSubscribe, children }) {
+export function Header({ site, image, months, onSubscribe, search, children }) {
   const years = {}
   Object.entries(months).forEach(([month, count]) => {
     const year = month.slice(-4)
@@ -23,17 +24,29 @@ export function Header({ site, image, months, onSubscribe, children }) {
       </Link>
       {children}
       <nav aria-label="Main">
-        <Link to="/">home</Link>
-        <Link to="/about/">about</Link>
-        <Link to="/thebestof/">faves</Link>
-        <Dropdown
-          placeholder="archive"
-          value={null}
-          options={Object.keys(years)
-            .reverse()
-            .map((year) => ({ label: year, options: years[year] }))}
-          onChange={(item) => navigate("/" + item.value + "/")}
-        />
+        <div className="headerTools" data-searching={search.open}>
+          <div className="headerLinks" aria-hidden={search.open}>
+            <Link to="/">home</Link>
+            <Link to="/about/">about</Link>
+            <Link to="/thebestof/">faves</Link>
+            <Dropdown
+              placeholder="archive"
+              value={null}
+              options={Object.keys(years)
+                .reverse()
+                .map((year) => ({ label: year, options: years[year] }))}
+              onChange={(item) => navigate("/" + item.value + "/")}
+            />
+          </div>
+          <div className="menuSearch">
+            <SearchBar
+              isOpen={search.open}
+              openSearch={search.start}
+              clearSearch={search.close}
+              searchFunction={search.submit}
+            />
+          </div>
+        </div>
         <button
           type="button"
           className="signUp"
