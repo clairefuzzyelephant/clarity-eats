@@ -1,7 +1,7 @@
 ---
 title: 「 taiwan travel diary 」 - 2026's new discoveries
 date: 2026-07-03
-featuredImage: ../../images/asia-2026/tw/dawan_matou.jpg
+featuredImage: ../../images/asia-2026/tw/chicken_rice.jpg
 ---
 
 This was my Nth time (where N > 15) in Taipei, and I usually think of it as visiting my second home rather than a true vacation. Enjoyable, predictable, comfortable.

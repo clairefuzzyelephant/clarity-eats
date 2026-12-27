@@ -31,7 +31,7 @@ Menya Naminooto (麺屋 波のおと 本店) is tucked away on a narrow alleyway
   </div>
 </div>
 
-I was pleasantly impressed by my tori-paitan ramen - the aromatic chicken bone broth was flavorful but not heavy and the noodles were unconventionally thick but delightfully QQ. My partner ordered a lighter shio broth ramen, which is what the place seems to specialize in, but he thought it was just okay.
+I was pleasantly impressed by the tori-paitan ramen - the aromatic chicken bone broth was flavorful but not heavy and the noodles were unconventionally thick but delightfully QQ. The shio broth ramen was much lighter and refreshing in a way,and seemed to be what the restaurant specialized in, but may be a bit on the blander side for rich tonkotsu broth enthusiasts.
 
 ### 2. Yufuin Ryokan Gettouan ★★★★★
 
@@ -170,7 +170,7 @@ Let me context set - we arrived on a Tuesday night around 8pm. The whole bar was
 
 As an introvert myself, I’ve rarely conversed with store/restaurant owners, both during traveling and in my home country, besides the bare minimum of what I want to order and buy. I have never had a conversation with other people in the same restaurant either - even when I want to (which is rare), it feels too intimidating and I don’t know what to say.
 
-So it feels crazy to me that my partner and I spent 3 whole hours here on a weekday night, chatting with the owner and the other locals sitting at the bar. The atmosphere the owner created was warm and inviting - with my broken Japanese I heard him encourage the locals to ask us random questions during awkward silences. I even did a little language exchange with the person sitting next to us - he practiced his English, and I practiced my Japanese, and we talked about work, school, daily life, Pokemon, Studio Ghibli, and everything under the sun. Everyone else was super friendly as well - even though they were hesitant to try using English, the earnestness and genuineness was truly felt.
+So it feels crazy to me that we spent 3 whole hours here on a weekday night, chatting with the owner and the other locals sitting at the bar. The atmosphere the owner created was warm and inviting - with my broken Japanese I heard him encourage the locals to ask us random questions during awkward silences. I even did a little language exchange with the person sitting next to us - he practiced his English, and I practiced my Japanese, and we talked about work, school, daily life, Pokemon, Studio Ghibli, and everything under the sun. Everyone else was super friendly as well - even though they were hesitant to try using English, the earnestness and genuineness was truly felt.
 
 (Obviously the food was good too although it was pretty much your standard izakaya food. The owner's signature dish, the beef Titanic, was really delicious.)
 
@@ -239,7 +239,7 @@ Waited 30 min in the rain but it was worth it. Quite solidly the best ramen I've
 
 ### 8. GYUKATSU Kyoto Katsugyu Tenjin Nishi-dori ★★☆☆☆
 
-I've never had gyukatsu before so I thought it was fine. Nothing crazy but it was cool that I got to cook the gyukatsu myself on a hot stone grill, and I thought the original gyukatsu tasted like what I'd expect. However my partner ordered the aged gyukatsu and said it was the worst that he's ever had...
+I've never had gyukatsu before so I thought it was fine. Nothing crazy but it was cool that I got to cook the gyukatsu myself on a hot stone grill, and I thought the original gyukatsu tasted like what I'd expect.
 
 <div style="text-align: center;">
     <img

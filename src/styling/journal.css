@@ -346,6 +346,12 @@ body:has(.journal) {
   .story img {
     width: 32%;
   }
+  .leadStories .story:first-child {
+    grid-row: auto;
+    padding-bottom: 20px;
+    border-bottom: var(--rule);
+    margin-bottom: 4px; /* Adds to the 16px grid gap. */
+  }
   .leadStories .story:first-child img {
     aspect-ratio: 1.75;
   }
