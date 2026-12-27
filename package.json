@@ -14,14 +14,10 @@
     "test": "echo \"Write tests! -> https://gatsby.dev/unit-testing\" && exit 1"
   },
   "dependencies": {
-    "@fortawesome/free-regular-svg-icons": "^6.1.2",
-    "@fortawesome/react-fontawesome": "^0.2.0",
-    "formik": "^2.2.9",
     "gatsby": "^5.15.0",
     "gatsby-plugin-disqus": "^1.2.6",
     "gatsby-plugin-flexsearch": "^1.0.3",
     "gatsby-plugin-image": "^3.15.0",
-    "gatsby-plugin-local-search": "^2.0.1",
     "gatsby-plugin-mailchimp": "^5.2.2",
     "gatsby-plugin-sharp": "^5.15.0",
     "gatsby-plugin-sitemap": "^6.15.0",
@@ -32,18 +28,12 @@
     "graphql": "^16.12.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
-    "react-helmet": "^6.1.0",
     "react-icons": "^4.7.1",
-    "react-select": "^5.4.0",
-    "react-use-flexsearch": "^0.1.1"
+    "react-select": "^5.4.0"
   },
   "devDependencies": {
-    "clear": "^0.1.0",
     "dotenv": "^16.0.1",
-    "handlebars": "^4.7.7",
-    "netlify": "^11.0.2",
-    "prettier": "^2.7.1",
-    "prompt": "^1.3.0"
+    "prettier": "^2.7.1"
   },
   "repository": {
     "type": "git",
@@ -51,5 +41,21 @@
   },
   "bugs": {
     "url": "https://github.com/gatsbyjs/gatsby/issues"
+  },
+  "overrides": {
+    "sanitize-html": "^2.18.2",
+    "immutable": "^3.8.4",
+    "sharp": "^0.35.5",
+    "lodash": "^4.18.0",
+    "path-to-regexp@0.1.12": "0.1.13",
+    "cookie@0.5.0": "^0.7.2",
+    "serialize-javascript@5": "^7.0.5",
+    "webpack": "^5.104.1",
+    "uuid": "^11.1.1",
+    "webpack-dev-middleware": "^7.4.6",
+    "@graphql-tools/utils": "^12.0.1",
+    "css-what": "^8.1.0",
+    "parse5@7": "^8.1.1",
+    "tmp": "^0.2.6"
   }
 }
