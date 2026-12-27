@@ -190,3 +190,14 @@ exports.createPages = async ({ graphql, actions }) => {
     })
   })
 }
+
+// Gatsby's Head renderer calls require("deepmerge") as a function. Use Gatsby's
+// own CommonJS entry instead of the older ES module hoisted by npm.
+exports.onCreateWebpackConfig = ({ stage, actions }) => {
+  if (stage === "build-html" || stage === "develop-html") {
+    const deepmerge = require.resolve("deepmerge", {
+      paths: [path.dirname(require.resolve("gatsby/package.json"))],
+    })
+    actions.setWebpackConfig({ resolve: { alias: { "deepmerge$": deepmerge } } })
+  }
+}

@@ -1,10 +1,17 @@
 import React from "react"
+import Seo from "../templates/Seo"
 import { graphql } from "gatsby"
 import "../styling/index.css"
 
 import Journal from "./Journal"
 import JournalLayout from "./JournalLayout"
-import { Helmet } from "react-helmet"
+
+export function Head({ location, pageContext: { month, currentPage } }) {
+  const title = month
+    ? month.slice(0, -4) + " " + month.slice(-4)
+    : currentPage > 1 ? "earlier posts, page " + currentPage : null
+  return <Seo path={location.pathname} title={title} />
+}
 
 export default function Home({ data, pageContext }) {
   const { blog } = data
@@ -18,10 +25,6 @@ export default function Home({ data, pageContext }) {
 
   return (
     <div>
-      <Helmet>
-        <meta charSet="utf-8" />
-        <title>clarity eats</title>
-      </Helmet>
       <JournalLayout>
         {title && <h1 className="feedHeading">{title}</h1>}
         <Journal data={blog.posts} context={pageContext} />

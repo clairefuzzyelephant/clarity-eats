@@ -1,4 +1,5 @@
 import React from "react"
+import Seo from "../templates/Seo"
 import JournalLayout from "../templates/JournalLayout"
 export default function About() {
   return (
@@ -33,4 +34,9 @@ export default function About() {
       </article>
     </JournalLayout>
   )
+}
+
+
+export function Head({ location }) {
+  return <Seo path={location.pathname} title="about" description="hello and welcome to my travel and food blog! i love trying foods in new places, so i decided to make a blog out of it." />
 }

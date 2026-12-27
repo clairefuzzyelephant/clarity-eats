@@ -1,4 +1,5 @@
 import React from "react"
+import Seo from "../templates/Seo"
 import JournalLayout from "../templates/JournalLayout"
 export default function TheBestOf() {
   return (
@@ -27,4 +28,9 @@ export default function TheBestOf() {
       </article>
     </JournalLayout>
   )
+}
+
+
+export function Head({ location }) {
+  return <Seo path={location.pathname} title="faves" description="the best of nyc according to me. updated periodically." />
 }

@@ -1,5 +1,7 @@
 ---
 title: 「 sf food reviews 」 - marufuku ramen @ sf japantown
+seoTitle: "a bowl of tonkotsu at marufuku ramen in sf japantown"
+description: "I like my tonkotsu rich but not too heavy (rip cholesterol...). At Marufuku I went with medium spice. There's a Kinokuniya on the same floor if you have to wait!"
 date: 2022-06-11
 featuredImage: ../../images/bayArea/IMG_1350.jpg
 ---

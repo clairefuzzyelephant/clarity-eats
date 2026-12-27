@@ -1,8 +1,21 @@
 import React from "react"
+import Seo from "../templates/Seo"
 import { graphql, Link } from "gatsby"
 import "../styling/single-post.css"
 import { Disqus } from "gatsby-plugin-disqus"
 import JournalLayout from "./JournalLayout"
+
+export function Head({ data: { markdownRemark: post } }) {
+  const { title, seoTitle, description } = post.frontmatter
+  return (
+    <Seo
+      path={post.fields.slug}
+      title={seoTitle || title}
+      description={description || post.excerpt}
+      post={post.frontmatter}
+    />
+  )
+}
 
 export default function BlogPost({ data, pageContext }) {
   const { prev, next, related = [] } = pageContext
@@ -103,9 +116,14 @@ export const query = graphql`
     }
     markdownRemark(fields: { slug: { eq: $slug } }) {
       html
+      excerpt(pruneLength: 160)
       id
       frontmatter {
         title
+        seoTitle
+        description
+        published: date(formatString: "YYYY-MM-DD")
+        featuredImage { publicURL }
         date(formatString: "LL")
       }
       fields {
