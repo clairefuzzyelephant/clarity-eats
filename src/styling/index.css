@@ -121,7 +121,7 @@ html {
 }
 
 .item-search p {
-    margin-top: 2px;
+    /* margin-top: 2px; */
     margin-left: 15px;
     font-size: 12px;
 }
@@ -339,5 +339,31 @@ html {
         width: 80vw;
         margin-bottom: 10vh;
         text-align: center;
+    }
+}
+
+/* Shared feedback for site links and buttons, including the 404 page. */
+:is(.journal, .siteContainer) :is(a, button:enabled:not(.mapPin)):is(:hover, :focus-visible) {
+    text-decoration: none;
+    color: #634b28;
+    text-shadow: 0 1px 2px #69451e33, 0 0 9px #c99c5280;
+}
+
+:is(.journal, .siteContainer) :is(a, button):focus-visible {
+    outline: 2px solid #896d42;
+    outline-offset: 4px;
+}
+
+.journal .searchBar button:focus-visible {
+    outline-offset: -3px;
+}
+
+:is(.journal, .siteContainer) :is(a, button):is(:hover, :focus-visible) svg {
+    filter: drop-shadow(0 0 4px #c99c5280);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    :is(.journal, .siteContainer) :is(a, button:not(.clearButton, .menuSearchButton, .mapPin)) {
+        transition: color 220ms var(--search-easing, ease), text-shadow 220ms var(--search-easing, ease);
     }
 }

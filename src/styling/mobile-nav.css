@@ -1,0 +1,181 @@
+.phoneActions,
+.phoneFoot {
+  display: none;
+}
+@media (max-width: 720px) {
+  .journal .journalHeader {
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 0;
+    flex-wrap: nowrap;
+    padding: 10px 0;
+  }
+  .journalHeader > nav,
+  .journal .menuToolbar .menuSearch,
+  .journal > .footer {
+    display: none;
+  }
+  .journal .wordmark {
+    font-size: clamp(22px, 7.2vw, 30px);
+    gap: 4px;
+    letter-spacing: -1px;
+    white-space: nowrap;
+  }
+  .journal .wordmark img {
+    width: clamp(40px, 12vw, 52px);
+    height: auto;
+  }
+  .journal .menuContainer {
+    padding: 10px 0;
+  }
+  .journal .menuToolbar {
+    padding: 0;
+  }
+  .phoneActions {
+    display: flex;
+    color: #816b46;
+  }
+  .phoneActions button,
+  .phoneFoot button,
+  .phoneFoot a,
+  .phoneSheet a {
+    min-height: 44px;
+    min-width: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    background: none;
+    color: inherit;
+    cursor: pointer;
+    border: 0;
+    font: inherit;
+    padding: 0;
+  }
+  .phoneActions svg,
+  .phoneFoot svg {
+    font-size: 21px;
+  }
+  body:has(.phoneSheet[open]) {
+    overflow: hidden;
+  }
+  .phoneSheet {
+    border: none;
+    border-radius: 22px 22px 0 0;
+    padding: 0;
+    margin: auto auto 0;
+    width: 100%;
+    max-width: 100%;
+    max-height: 80dvh;
+    background: #f5f5ee;
+    color: #1b1102;
+    overscroll-behavior: contain;
+  }
+  .phoneSheet::backdrop {
+    background: #20160666;
+  }
+  .phoneSheet > div {
+    padding: 12px 6% calc(22px + env(safe-area-inset-bottom));
+  }
+  .phoneBar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+  }
+  .phoneBar h2 {
+    outline: none;
+  }
+  .journalHeader .phoneSheet nav {
+    display: block;
+    font-size: 18px;
+    color: #604c2e;
+  }
+  .phoneSheet nav button,
+  .phoneSheet a {
+    width: 100%;
+    text-align: left;
+    justify-content: space-between;
+    border-top: var(--rule);
+    padding: 12px 0;
+  }
+  .phoneSheet input {
+    box-sizing: border-box;
+    width: 100%;
+    border: var(--rule);
+    border-radius: 10px;
+    font: inherit;
+    padding: 12px;
+  }
+  .phoneSheet [role="status"] {
+    margin: 12px 0;
+    font-size: 14px;
+    color: #70562f;
+  }
+  .journal #updates {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+    margin-bottom: 14px;
+    padding: 22px 16px 10px;
+  }
+  .journal #updates .journalSocial {
+    order: 3;
+    font-size: 21px;
+  }
+  .journal #updates input,
+  .journal #updates button,
+  .travel .location__option {
+    min-height: 44px;
+  }
+  .journal #updates input {
+    width: 100%;
+    max-width: 300px;
+  }
+  .journal #updates .subscribeButton {
+    margin: 0 auto;
+  }
+  .phoneFoot {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    color: #785f39;
+    font-size: 16px;
+    text-align: center;
+    padding-bottom: calc(24px + env(safe-area-inset-bottom));
+  }
+  .phoneFoot nav {
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    border-bottom: var(--rule);
+    padding-bottom: 8px;
+  }
+  .phoneFoot small {
+    width: 100%;
+    margin-top: 8px;
+  }
+  .journal .story:active,
+  .phoneActions button:active,
+  .phoneFoot a:active {
+    background: #e9dcc266;
+    border-radius: 8px;
+  }
+  #destinations {
+    scroll-margin-top: 14px;
+  }
+}
+@media (max-width: 720px) and (prefers-reduced-motion: no-preference) {
+  .phoneSheet[open] {
+    animation: phoneRise 320ms var(--search-easing);
+  }
+  @keyframes phoneRise {
+    from {
+      transform: translateY(100%);
+    }
+    to {
+      transform: translateY(0);
+    }
+  }
+}

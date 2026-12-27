@@ -1,35 +1,52 @@
-import addToMailchimp from 'gatsby-plugin-mailchimp';
-import React, { useState } from "react";
+import addToMailchimp from "gatsby-plugin-mailchimp"
+import React, { useState } from "react"
+import "../styling/subscribe.css"
 
-import "../styling/subscribe.css";
+export default function Subscribe({ onSuccess }) {
+  const [status, setStatus] = useState("idle")
 
-export default function Subscribe() {
-
-    // const [subscribed, setSubscribed] = useState(false);
-    const [subscribeButtonText, setSubscribeButtonText] = useState("subscribe")
-    const [email, setEmail] = useState("");
-
-    async function signUpNewsletter(e) {
-        e.preventDefault();
-        setSubscribeButtonText("loading...");
-        let res = await addToMailchimp(email);
-        if (res.result === "success") {
-            setSubscribeButtonText("thanks for subscribing!");
-            setEmail("");
-        } else {
-            setSubscribeButtonText("error :(... try again?");
-        }
+  async function signUpNewsletter(event) {
+    event.preventDefault()
+    if (status === "pending") return
+    const form = event.currentTarget
+    setStatus("pending")
+    try {
+      const response = await addToMailchimp(form.elements.email.value.trim())
+      if (response.result === "success") {
+        form.reset()
+        setStatus("success")
+        if (onSuccess) onSuccess()
+      } else {
+        setStatus("error")
+      }
+    } catch {
+      setStatus("error")
     }
-    return (
-        <div>
-            {/* <form onSubmit={async e => await signUpNewsletter(e)}> */}
-                <input type="text" placeholder="email address" value={email} onChange={e => setEmail(e.target.value)}/>
-                <div 
-                    className="subscribeButton"
-                    onClick={async e => await signUpNewsletter(e)}>
-                        {subscribeButtonText}
-                    </div> 
-            {/* </form> */}
-        </div>
-    );
+  }
+
+  return (
+    <form className="newsletter" onSubmit={signUpNewsletter}>
+      <input
+        name="email"
+        type="email"
+        required
+        autoComplete="email"
+        placeholder="email address"
+        aria-label="Email address"
+        readOnly={status === "pending"}
+        onChange={() => setStatus("idle")}
+      />
+      <button
+        className="subscribeButton"
+        type="submit"
+        disabled={status === "pending"}
+      >
+        {status === "pending" ? "subscribing..." : "subscribe"}
+      </button>
+      <div role="status">
+        {status === "success" && "thanks for subscribing!"}
+        {status === "error" && "couldn’t subscribe. please try again."}
+      </div>
+    </form>
+  )
 }

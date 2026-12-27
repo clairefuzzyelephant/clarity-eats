@@ -2,77 +2,111 @@ import React from "react"
 import { graphql, Link } from "gatsby"
 import "../styling/single-post.css"
 import { Disqus } from "gatsby-plugin-disqus"
-import Footer from "./Footer"
-import ocarinaTotoro from "../images/totoro-gif2music.gif"
-import { navigate } from "gatsby"
+import JournalLayout from "./JournalLayout"
 
 export default function BlogPost({ data, pageContext }) {
-  const { prev, next } = pageContext
+  const { prev, next, related = [] } = pageContext
   const post = data.markdownRemark
 
-  let disqusConfig = {
+  const heading = post.frontmatter.title
+    .replace(/「 +/g, "「\u00a0")
+    .replace(/ +」/g, "\u00a0」")
+
+  const disqusConfig = {
     url: "https://clarity-eats.netlify.app" + post.fields.slug,
     title: post.frontmatter.title,
     identifier: post.id,
   }
 
   return (
-    <div className="singlePostViewSiteContainer">
-      <img
-        className="singlePostViewSideImage"
-        alt="Ocarina totoro"
-        src={ocarinaTotoro}
-      />
-      <div className="singlePostContainer">
-        <div onClick={() => navigate("/")} className="singlePostBackButton">
-          ← home
-        </div>
-        <h1>{post.frontmatter.title}</h1>
-        <small>{post.frontmatter.date}</small>
-        <div dangerouslySetInnerHTML={{ __html: post.html }} />
-        <div className="singlePostEndNavigation">
-          {next ? (
-            <Link to={next.fields.slug} className="singlePostBackButton">
-              ← newer post
+    <JournalLayout>
+      <div className="readingLayout">
+        <article className="readingArticle">
+          <header>
+            <h1>{heading}</h1>
+            <time>{post.frontmatter.date}</time>
+          </header>
+          <div
+            className="readingBody"
+            dangerouslySetInnerHTML={{ __html: post.html }}
+          />
+          <nav aria-label="Post navigation" className="singlePostEndNavigation">
+            {next ? (
+              <Link to={next.fields.slug} className="singlePostBackButton">
+                ← newer post
+              </Link>
+            ) : (
+              <div />
+            )}
+            <Link to="/" className="singlePostBackButton">
+              home
             </Link>
-          ) : (
-            <div />
-          )}
-          <Link to="/" className="singlePostBackButton">
-            home
-          </Link>
-          {prev ? (
-            <Link to={prev.fields.slug} className="singlePostBackButton">
-              older post →
-            </Link>
-          ) : (
-            <div style={{ width: "100px" }} />
-          )}
-        </div>
+            {prev ? (
+              <Link to={prev.fields.slug} className="singlePostBackButton">
+                older post →
+              </Link>
+            ) : (
+              <span />
+            )}
+          </nav>
+        </article>
+        {related.length > 0 && (
+          <aside className="readingAside" aria-label="Related stories">
+            <h2>keep exploring</h2>
+            {related.map(slug => {
+              const story = data.suggestions.nodes.find(
+                item => item.fields.slug === slug
+              )
+              if (!story) return null
+              const { title, date, featuredImage } = story.frontmatter
+              return (
+                <Link className="story" key={slug} to={slug}>
+                  <img alt="" src={featuredImage.childImageSharp.resize.src} />
+                  <div>
+                    {title}
+                    <time>{date}</time>
+                  </div>
+                </Link>
+              )
+            })}
+          </aside>
+        )}
+        <section className="readingComments">
+          <h2>share your thoughts!</h2>
+          <Disqus config={disqusConfig} />
+        </section>
       </div>
-      <div className="commentSection">
-        <h1>share your thoughts!</h1>
-        <Disqus config={disqusConfig} />
-      </div>
-      <Footer />
-    </div>
+    </JournalLayout>
   )
 }
 export const query = graphql`
-  query BlogQuery($slug: String!) {
+  query JournalArticleQuery($slug: String!, $related: [String!]! = []) {
+    suggestions: allMarkdownRemark(
+      filter: { fields: { slug: { in: $related } } }
+    ) {
+      nodes {
+        fields {
+          slug
+        }
+        frontmatter {
+          title
+          date(formatString: "LL")
+          featuredImage {
+            childImageSharp {
+              resize(width: 280, height: 220) {
+                src
+              }
+            }
+          }
+        }
+      }
+    }
     markdownRemark(fields: { slug: { eq: $slug } }) {
       html
       id
       frontmatter {
         title
         date(formatString: "LL")
-        featuredImage {
-          childImageSharp {
-            fluid(maxWidth: 800) {
-              ...GatsbyImageSharpFluid
-            }
-          }
-        }
       }
       fields {
         slug

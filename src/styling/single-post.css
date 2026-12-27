@@ -1,96 +1,123 @@
-@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300&display=swap');
-
-/* .blogPostContainer {
-    width: 500px;
-    max-width: 85vw;
-    height: fit-content;
-    font-family: 'Nunito Sans', sans-serif;
-} */
-
-.singlePostBackButton {
-    background-color: white;
-    border-radius: 10px;
-    background-color: rgb(245, 245, 238);
-    text-decoration: none;
-    color: rgb(27, 17, 2);
-    padding: 5px 10px;
-    width: fit-content;
+.readingLayout {
+  display: grid;
+  grid-template-columns: minmax(0, 2.15fr) minmax(290px, 1fr);
+  gap: 42px clamp(32px, 4vw, 64px);
+  margin-top: 38px;
+  align-items: start;
 }
-
-.singlePostBackButton:hover {
-    color: rgb(96, 60, 7);
-    cursor: pointer;
+.readingArticle,
+.readingComments {
+  min-width: 0;
+  grid-column: 1;
 }
-
-.commentSection {
-    background-color: white;
-    width: 700px;
-    margin-top: 50px;
-    margin-left: calc(50vw - 390px);
-    padding: 10px 40px 40px 40px;
-    border-radius: 10px;
-    box-shadow: 2px 1px 5px rgba(0, 0, 0, 0.3);
-    margin-bottom: 60px;
+.readingArticle header {
+  padding-bottom: 24px;
+  border-bottom: var(--rule);
 }
-
-.commentSectionName input {
-    font-family: 'Nunito Sans', sans-serif;
-    padding: 2px;
-    width: 500px;
-    margin-bottom: 10px;
-    border-radius: 10px;
-    padding-inline: 10px;
-    border: 1px solid rgba(27, 17, 2, 0.5);
+.readingArticle h1 {
+  font-size: clamp(28px, 2.8vw, 38px);
+  font-weight: 400;
+  line-height: 1.26;
+  margin: 0 0 14px;
+  text-wrap: balance;
 }
-
-.commentSectionComment textarea {
-    font-family: 'Nunito Sans', sans-serif;
-    padding: 3px;
-    width: 500px;
-    border-radius: 10px;
-    padding-inline: 10px;
-    border: 1px solid rgba(27, 17, 2, 0.5);
+.readingArticle time {
+  color: #776446;
+  font-size: 15px;
 }
-
-.commentSectionSendButton button {
-    font-family: 'Nunito Sans', sans-serif;
-    border-radius: 10px;
-    border: 1px solid rgba(27, 17, 2, 0.5);
-    padding-inline: 10px;
-    background-color: rgb(245, 245, 238);
-    color: rgb(27, 17, 2);
+.readingBody {
+  font-size: 18px;
+  line-height: 1.78;
+  overflow-wrap: anywhere;
 }
-
+.readingBody p {
+  margin: 1.25em 0;
+}
+.readingBody h2,
+.readingBody h3 {
+  margin: 1.7em 0 0.6em;
+  line-height: 1.35;
+}
+.readingBody img,
+.readingBody iframe,
+.readingBody video {
+  max-width: 100%;
+  border-radius: 10px;
+}
+.readingBody img {
+  object-fit: cover;
+}
+.readingBody div {
+  min-width: 0;
+}
+.journal .readingBody a {
+  color: #775a30;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.readingAside {
+  border-left: var(--rule);
+  padding-left: clamp(20px, 2vw, 32px);
+}
+.readingAside .story {
+  font-size: 16px;
+  gap: 14px;
+  margin-bottom: 18px;
+}
+.readingAside .story:last-child {
+  border: 0;
+  margin-bottom: 0;
+}
+.readingAside .story img {
+  width: 34%;
+  aspect-ratio: 1.14;
+}
+.readingAside .story time {
+  font-size: 13px;
+}
 .singlePostEndNavigation {
-    display: flex;
-    justify-content: space-between;
-    max-width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: var(--rule);
+  margin-top: 36px;
+  padding-top: 22px;
+  gap: 8px;
+  font-size: 16px;
 }
-
-.singlePostViewSideImage {
-    position: fixed;
-    bottom: 0;
-    margin-top: 50px;
-    width: 250px;
-    /* margin-left: -80px; */
-    opacity: 80%;
+.journal .singlePostBackButton {
+  color: #75572f;
 }
-
-@media (max-width: 1280px) {
-    .singlePostViewSideImage {
-        display: none;
-    }
+@media (min-width: 961px) and (min-height: 650px) {
+  .readingAside {
+    position: sticky;
+    top: 32px;
+  }
 }
-
-@media (max-width: 1000px) {
-    .commentSection {
-        background-color: white;
-        width: 75vw;
-        margin-top: 50px;
-        margin-left: calc(12.5vw - 40px);
-        padding: 10px 40px 40px 40px;
-        border-radius: 10px;
-        box-shadow: 2px 1px 5px rgba(0, 0, 0, 0.3);
-        margin-bottom: 60px;
-    }
+@media (max-width: 960px) {
+  .readingLayout {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 740px;
+    margin: 28px auto 0;
+    gap: 32px;
+  }
+  .readingAside {
+    border: 0;
+    padding: 0;
+  }
+  .readingAside .story img {
+    max-width: 144px;
+  }
+}
+@media (max-width: 560px) {
+  .readingBody {
+    font-size: 17px;
+    line-height: 1.68;
+  }
+  .readingBody img[style*="height:"]:not([style*="width:"]) {
+    height: auto !important;
+  }
+  .singlePostEndNavigation {
+    font-size: 14px;
+  }
 }

@@ -1,0 +1,521 @@
+html:has(.journal) {
+  width: 100%;
+}
+body:has(.journal) {
+  margin: 0;
+}
+.journal {
+  --search-duration: 380ms;
+  --search-easing: cubic-bezier(0.22, 1, 0.36, 1);
+  --rule: 1px solid #dcd9ca;
+  --gap: clamp(18px, 3vw, 38px);
+  max-width: 1120px;
+  width: 90%;
+  margin: auto;
+  color: #1b1102;
+  font: 300 18px/1.45 "Nunito Sans", sans-serif;
+}
+.journal a {
+  color: inherit;
+  text-decoration: none;
+}
+.journalHeader,
+.journalHeader nav,
+.wordmark,
+.journalSocial,
+.journalPages,
+.journal #updates {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+.journalHeader {
+  justify-content: space-between;
+  padding: 22px 0;
+  border-bottom: var(--rule);
+  flex-wrap: wrap;
+  position: relative;
+  z-index: 5;
+}
+.journalHeader nav {
+  color: #846f4e;
+}
+.journal .wordmark {
+  font: 42px "Share Tech Mono", monospace;
+  text-shadow: 1px 2px 3px #38220433;
+  gap: 8px;
+}
+.wordmark img {
+  width: 85px;
+  height: 85px;
+  object-fit: contain;
+}
+.journalHeader .signUp,
+.journal #updates {
+  background: #e9dcc2;
+  border-radius: 10px;
+  padding: 9px 17px;
+  color: #342717;
+}
+.journalHeader .menuOptions {
+  width: 4.9em;
+  font: inherit;
+}
+.journal .journalHeader .menuLocationSelect {
+  font: inherit;
+}
+.journalHeader .location__indicator-separator {
+  display: none;
+}
+.journalHeader .location__value-container {
+  padding: 0;
+}
+.journalHeader .location__placeholder {
+  margin: 0;
+}
+.journalHeader .location__dropdown-indicator {
+  padding: 2px;
+  color: inherit;
+}
+.journal .menuLocationSelect {
+  width: 100%;
+  height: auto;
+  font-size: 16px;
+}
+.journal .location__menu {
+  min-width: 185px;
+  z-index: 4;
+  text-align: left;
+}
+.journalHeader .location__menu {
+  right: 0;
+}
+.journal .location__control {
+  margin-top: 0;
+}
+.journal .location__control--is-focused {
+  outline: 2px solid #ab9a7a;
+}
+.journal .location__placeholder {
+  color: #846f4e;
+}
+.journal .location__option {
+  cursor: pointer;
+}
+.journal .location__option--is-selected {
+  color: #241909;
+}
+.journal .menuContainer {
+  width: 100%;
+  padding: 22px 0;
+  margin: 0;
+}
+.journal h1.menuOptions,
+.journal h2 {
+  font: 26px "Share Tech Mono", monospace;
+  width: auto;
+  margin: 0;
+}
+.journal h2 {
+  margin: 0 0 22px;
+}
+.leadStories,
+.storyPairs {
+  display: grid;
+  gap: 22px var(--gap);
+  grid-template-columns: minmax(0, 1.18fr) minmax(0, 1fr);
+}
+.story {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  padding-bottom: 18px;
+  border-bottom: var(--rule);
+  font-size: clamp(16px, 1.5vw, 20px);
+}
+.story img {
+  display: block;
+  width: min(13vw, 166px);
+  aspect-ratio: 1.22;
+  object-fit: cover;
+  border-radius: 10px;
+}
+.story time {
+  display: block;
+  color: #776446;
+  margin-top: 7px;
+  font-size: 14px;
+}
+.leadStories .story:first-child {
+  display: block;
+  border: 0;
+  padding: 0;
+}
+.leadStories .story:first-child {
+  grid-row: span 3;
+  font-size: clamp(22px, 2.1vw, 29px);
+}
+.leadStories .story:first-child img {
+  width: 100%;
+  aspect-ratio: 1.4;
+  margin-bottom: 16px;
+}
+.travel {
+  text-align: center;
+  background: #eee8d9;
+  padding: 28px 4%;
+  margin: 44px 0;
+  border-radius: 16px;
+}
+.travel h2 {
+  margin-bottom: 10px;
+}
+.atlas {
+  max-width: 770px;
+  position: relative;
+  margin: 0 auto 15px;
+}
+.atlas img,
+.atlas svg {
+  display: block;
+  width: 100%;
+}
+.atlas svg {
+  position: absolute;
+  inset: 0;
+}
+.mapPin {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  transform: translate(-50%, -50%);
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  width: clamp(13px, 3vw, 32px);
+  aspect-ratio: 1;
+}
+.mapPin:before {
+  content: "";
+  width: 46%;
+  aspect-ratio: 1;
+  background: #85633b;
+  border: 2px solid #fffaf0;
+  border-radius: 50% 50% 0 50%;
+  transform: rotate(45deg);
+  box-shadow: 1px 2px 4px #38220444;
+  transition: background 0.18s;
+}
+.mapPin span {
+  display: none;
+  position: absolute;
+  bottom: 100%;
+  white-space: nowrap;
+  color: white;
+  background: #422f1f;
+  border-radius: 6px;
+  padding: 5px 10px;
+  font: 15px "Nunito Sans", sans-serif;
+}
+.mapPin:hover,
+.mapPin:focus-visible {
+  z-index: 2;
+}
+.mapPin:hover span,
+.mapPin:focus-visible span {
+  display: block;
+}
+.mapPin:hover:before,
+.mapPin[aria-pressed="true"]:before,
+.mapPin:focus-visible:before {
+  background: #281701;
+}
+.travel .menuOptions {
+  width: min(100%, 236px);
+  margin: auto;
+  background: #fffdf8;
+  border-radius: 9px;
+  text-align: left;
+  padding: 3px;
+}
+.travelResults {
+  margin: 24px auto 0;
+  max-width: 760px;
+  text-align: left;
+}
+.travelResults > button {
+  float: right;
+}
+.travelPages {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid #d7ccaf;
+  margin-top: 8px;
+  padding-top: 8px;
+  font-size: clamp(14px, 2vw, 16px);
+}
+.travelPages button {
+  min-height: 44px;
+}
+.travelPages button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+.travelResults button {
+  font: inherit;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  color: #70562f;
+}
+.travelResults time {
+  color: #776446;
+  font-size: 14px;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.travelResults a {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: 12px;
+  overflow-wrap: anywhere;
+  padding: 12px 0;
+  border-top: 1px solid #d7ccaf;
+  margin-top: 8px;
+}
+.journalPages,
+.journalSocial {
+  justify-content: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.journalPages {
+  margin: 36px auto;
+}
+.journalPages a,
+.journalSocial a {
+  padding: 9px 14px;
+}
+.journalPages [aria-current] {
+  background: #e9dcc2;
+  border-radius: 8px;
+}
+.journal #updates {
+  justify-content: space-around;
+  flex-wrap: wrap;
+  margin: 44px 0 24px;
+  padding: 24px;
+  font-size: 16px;
+  text-align: center;
+}
+.journal #updates input {
+  padding: 8px 12px;
+  border-radius: 18px;
+  border: var(--rule);
+  font: inherit;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+.journal .footer,
+.journal .webFooter {
+  position: static;
+  width: 100%;
+  font-size: 15px;
+}
+.journal .mobileFooter {
+  display: none;
+}
+.journal .webFooter {
+  display: block;
+}
+.journal .item-search {
+  margin: 0 0 22px;
+  width: auto;
+}
+.journal .item-search-text {
+  flex: 1;
+  width: auto;
+}
+@media (max-width: 900px) {
+  .journalHeader {
+    justify-content: center;
+    gap: 8px;
+    flex-direction: column;
+  }
+  .journalHeader nav {
+    gap: 12px;
+  }
+  .journal .wordmark {
+    font-size: 32px;
+  }
+  .wordmark img {
+    width: 62px;
+    height: 62px;
+  }
+}
+@media (max-width: 720px) {
+  .leadStories,
+  .storyPairs {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .story img {
+    width: 32%;
+  }
+  .leadStories .story:first-child img {
+    aspect-ratio: 1.75;
+  }
+  .journalHeader nav {
+    font-size: 15px;
+    gap: 9px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  .journalHeader .signUp {
+    padding: 6px 9px;
+  }
+
+  .journalHeader .location__menu {
+    right: 0;
+  }
+  .journal h1.menuOptions,
+  .journal h2 {
+    font-size: 21px;
+  }
+  .travel {
+    padding: 20px 3%;
+    margin: 28px 0;
+  }
+  .journal #updates {
+    gap: 6px;
+  }
+  .mapPin span {
+    font-size: 12px;
+  }
+  .journal .item-search img {
+    width: 100%;
+    aspect-ratio: 2;
+    object-fit: cover;
+  }
+}
+
+.journalPage {
+  max-width: 680px;
+  margin: clamp(32px, 6vw, 80px) auto;
+  line-height: 1.75;
+}
+.journalPage h1 {
+  font: 32px "Share Tech Mono", monospace;
+  margin: 0 0 24px;
+}
+.journalPage a {
+  color: #846f4e;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.journalPage h3 {
+  margin: 0 0 8px;
+}
+.journalHeader a[aria-current="page"] {
+  color: #1b1102;
+}
+.travel .location__menu {
+  z-index: 6;
+}
+.journalHeader button.signUp,
+.newsletter .subscribeButton,
+.subscribeDialog .dismiss {
+  border: 0;
+  font: inherit;
+  cursor: pointer;
+  color: inherit;
+}
+.newsletter .subscribeButton {
+  display: block;
+  margin: 6px auto;
+  background: transparent;
+}
+body:has(.subscribeDialog[open]) {
+  overflow: hidden;
+}
+.subscribeDialog {
+  border: none;
+  color: #1b1102;
+  background: #f5f5ee;
+  width: min(390px, 90vw);
+  border-radius: 16px;
+  padding: 0;
+  box-shadow: 0 18px 60px #24180540;
+}
+.subscribeDialog::backdrop {
+  background: #20160666;
+}
+.subscribeDialog > div {
+  padding: 44px 24px 28px;
+  text-align: center;
+}
+.subscribeDialog h2 {
+  margin: 0;
+}
+.subscribeDialog p {
+  margin: 10px 0 20px;
+}
+.subscribeDialog input,
+.subscribeDialog .subscribeButton {
+  width: 100%;
+  box-sizing: border-box;
+  border-radius: 9px;
+  padding: 11px 14px;
+  font: inherit;
+}
+.subscribeDialog input {
+  border: 1px solid #c5b79e;
+}
+.subscribeDialog .subscribeButton {
+  background: #e9dcc2;
+  margin: 12px auto 0;
+}
+.subscribeDialog .dismiss {
+  position: absolute;
+  right: 3px;
+  top: 3px;
+  background: transparent;
+  font-size: 25px;
+  width: 42px;
+  height: 42px;
+}
+.newsletter [role="status"]:not(:empty) {
+  margin-top: 12px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .subscribeDialog[open] {
+    animation: signupEnter 300ms var(--search-easing);
+  }
+  @keyframes signupEnter {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .subscribeDialog[open][data-thanks="true"],
+  .subscribeDialog[open][data-thanks="true"]::backdrop {
+    animation: signupFade 300ms ease-in 3s forwards;
+  }
+  @keyframes signupFade {
+    to { opacity: 0; }
+  }
+}
+.journal :is(.story, .travelResults a) time,
+.journal .item-search p {
+  text-shadow: none;
+}

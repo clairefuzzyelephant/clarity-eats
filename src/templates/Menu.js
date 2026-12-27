@@ -1,123 +1,101 @@
 import React, { useState } from "react"
 import SearchBar from "./SearchBar.js"
 import Select from "react-select"
-import { AiOutlineSearch } from "react-icons/ai"
-import { IoGrid, IoList } from "react-icons/io5"
-import { IconContext } from "react-icons"
 
 import "../styling/menu.css"
 
-export default function Menu({
-  searchFunction,
-  clearSearch,
-  switchView,
-  isGrid,
-  isFiltering,
+export function Dropdown({
+  options,
+  value,
+  placeholder,
+  placement = "bottom",
+  onChange,
 }) {
-  const [location, setLocation] = useState("all")
-  const [searching, setSearching] = useState(false)
+  const [menuState, setMenuState] = useState("closed")
 
-  const options = [
-    //update this
-    { value: "all", label: "all locations" },
-    { value: "location/canada", label: "canada" },
-    { value: "location/korea", label: "korea" },
-    { value: "location/nyc", label: "new york" },
-    { value: "location/sfba", label: "sf bay area" },
-    { value: "location/taiwan", label: "taiwan" },
-    { value: "location/europe", label: "europe" },
-    { value: "location/japan", label: "japan" },
-  ]
+  function closeLocationMenu() {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      setMenuState("closed")
+    } else {
+      setMenuState((state) => (state === "open" ? "closing" : state))
+    }
+  }
 
   const customStyles = {
     control: (provided, state) => ({
       ...provided,
-      width: 150,
+      width: "100%",
       borderWidth: 0,
       boxShadow: 0,
       color: "#1B1102",
-      backgroundColor: "#F5F5EE",
+      backgroundColor: "transparent",
       marginTop: 4,
       cursor: "pointer",
     }),
   }
 
-  const filterByLocation = loc => {
-    if (loc.value === "all") {
-      setLocation(loc)
-      clearSearch()
-      return
-    }
-    setLocation(loc)
-    searchFunction(loc.value, loc.label)
-  }
+  return (
+    <div
+      className="menuOptions"
+      data-menu={menuState}
+      data-placement={placement}
+      onAnimationEnd={(event) => {
+        if (event.animationName === "locationCollapse") {
+          setMenuState("closed")
+        }
+      }}
+    >
+      <Select
+        classNamePrefix="location"
+        menuPlacement={placement}
+        menuIsOpen={menuState !== "closed"}
+        onMenuOpen={() => setMenuState("open")}
+        onMenuClose={closeLocationMenu}
+        styles={customStyles}
+        className="menuLocationSelect"
+        aria-label={placeholder}
+        instanceId={placeholder.replace(/ +/g, "-")}
+        isSearchable={false}
+        theme={(theme) => ({
+          ...theme,
+          colors: {
+            ...theme.colors,
+            text: "#1B1102",
+            primary25: "#E9DCC2",
+            primary75: "#E9DCC2",
+            primary50: "#d6c4a1",
+            primary: "#CCB995",
+          },
+        })}
+        value={value}
+        placeholder={placeholder}
+        onChange={onChange}
+        options={options}
+      />
+    </div>
+  )
+}
+export default function Menu({ title, searchFunction, clearSearch }) {
+  const [searching, setSearching] = useState(false)
 
-  function displaySearch() {
-    setSearching(!searching)
+  function closeSearch() {
+    clearSearch()
+
+    setSearching(false)
   }
 
   return (
-    <div className="menuContainer">
-      <div className="menuOptions">
-        <div>
-          <Select
-            styles={customStyles}
-            className={
-              searching ? "menuLocationSelectHidden" : "menuLocationSelect"
-            }
-            isSearchable={false}
-            theme={theme => ({
-              ...theme,
-              colors: {
-                ...theme.colors,
-                text: "#1B1102",
-                primary25: "#E9DCC2",
-                primary75: "#E9DCC2",
-                primary50: "#d6c4a1",
-                primary: "#CCB995",
-              },
-            })}
-            value={location}
-            placeholder="location"
-            defaultValue={"all locations"}
-            onChange={e => filterByLocation(e)}
-            options={options}
+    <div className={`menuContainer ${searching ? "isSearching" : ""}`}>
+      <div className="menuToolbar">
+        <h1 className="menuOptions">{title}</h1>
+        <div className="menuSearch">
+          <SearchBar
+            isOpen={searching}
+            openSearch={() => setSearching(true)}
+            searchFunction={searchFunction}
+            clearSearch={closeSearch}
           />
         </div>
-      </div>
-      <div className="menuSearch">
-        {searching ? (
-          <SearchBar
-            searchFunction={searchFunction}
-            clearSearch={() => {
-              clearSearch()
-              displaySearch()
-            }}
-          />
-        ) : (
-          <div className="menuViewOptions">
-            <IconContext.Provider
-              value={{
-                color: isFiltering ? "lightgrey" : "#ab9a7a",
-                className: isFiltering ? "disabledGridIcon" : "switchViewIcon",
-              }}
-            >
-              <div
-                onClick={isFiltering ? null : () => switchView()}
-                onKeyDown={null}
-              >
-                {isGrid ? <IoList /> : <IoGrid />}
-              </div>
-            </IconContext.Provider>
-            <IconContext.Provider
-              value={{ color: "#ab9a7a", className: "menuSearchIcon" }}
-            >
-              <div onClick={() => displaySearch()} onKeyDown={null}>
-                <AiOutlineSearch />
-              </div>
-            </IconContext.Provider>
-          </div>
-        )}
       </div>
     </div>
   )
