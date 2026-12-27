@@ -143,7 +143,7 @@ export function MobileActions({ menu, months, onSubscribe }) {
 
 export function MobileFooter({ menu }) {
   return (
-    <footer className="phoneFoot">
+    <div className="phoneFoot">
       <nav aria-label="Footer">
         <Links showArchive={() => menu.current.archive()} />
       </nav>
@@ -152,6 +152,6 @@ export function MobileFooter({ menu }) {
       </a>
       <a href="#journal-top">↑ back to top</a>
       <small>© clarity eats 2026</small>
-    </footer>
+    </div>
   )
 }

@@ -112,28 +112,8 @@
     font-size: 14px;
     color: #70562f;
   }
-  .journal #updates {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr);
-    gap: 12px;
-    margin-bottom: 14px;
-    padding: 22px 16px 10px;
-  }
-  .journal #updates .journalSocial {
-    order: 3;
-    font-size: 21px;
-  }
-  .journal #updates input,
-  .journal #updates button,
   .travel .location__option {
     min-height: 44px;
-  }
-  .journal #updates input {
-    width: 100%;
-    max-width: 300px;
-  }
-  .journal #updates .subscribeButton {
-    margin: 0 auto;
   }
   .phoneFoot {
     display: flex;

@@ -9,11 +9,22 @@ body:has(.journal) {
   --search-easing: cubic-bezier(0.22, 1, 0.36, 1);
   --rule: 1px solid #dcd9ca;
   --gap: clamp(18px, 3vw, 38px);
-  max-width: 1120px;
-  width: 90%;
-  margin: auto;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100svh;
   color: #1b1102;
   font: 300 18px/1.45 "Nunito Sans", sans-serif;
+}
+.journal > main,
+.journalHeader,
+.postcardBase,
+.postcard .phoneFoot {
+  width: min(90%, 1120px);
+  margin-inline: auto;
+}
+.journal > main {
+  flex: 1;
 }
 .journal a {
   color: inherit;
@@ -23,8 +34,7 @@ body:has(.journal) {
 .journalHeader nav,
 .wordmark,
 .journalSocial,
-.journalPages,
-.journal #updates {
+.journalPages {
   display: flex;
   align-items: center;
   gap: 22px;
@@ -50,8 +60,7 @@ body:has(.journal) {
   height: 85px;
   object-fit: contain;
 }
-.journalHeader .signUp,
-.journal #updates {
+.journalHeader .signUp {
   background: #e9dcc2;
   border-radius: 10px;
   padding: 9px 17px;
@@ -303,34 +312,6 @@ body:has(.journal) {
   background: #e9dcc2;
   border-radius: 8px;
 }
-.journal #updates {
-  justify-content: space-around;
-  flex-wrap: wrap;
-  margin: 44px 0 24px;
-  padding: 24px;
-  font-size: 16px;
-  text-align: center;
-}
-.journal #updates input {
-  padding: 8px 12px;
-  border-radius: 18px;
-  border: var(--rule);
-  font: inherit;
-  max-width: 100%;
-  box-sizing: border-box;
-}
-.journal .footer,
-.journal .webFooter {
-  position: static;
-  width: 100%;
-  font-size: 15px;
-}
-.journal .mobileFooter {
-  display: none;
-}
-.journal .webFooter {
-  display: block;
-}
 .journal .item-search {
   margin: 0 0 22px;
   width: auto;
@@ -389,9 +370,7 @@ body:has(.journal) {
     padding: 20px 3%;
     margin: 28px 0;
   }
-  .journal #updates {
-    gap: 6px;
-  }
+
   .mapPin span {
     font-size: 12px;
   }
@@ -512,10 +491,130 @@ body:has(.subscribeDialog[open]) {
     animation: signupFade 300ms ease-in 3s forwards;
   }
   @keyframes signupFade {
-    to { opacity: 0; }
+    to {
+      opacity: 0;
+    }
   }
 }
 .journal :is(.story, .travelResults a) time,
 .journal .item-search p {
   text-shadow: none;
+}
+
+.postcard {
+  --paper: #eee7d6;
+  background: var(--paper);
+  margin-top: 84px;
+  border-top: 1px solid #d9d0bb;
+  text-align: center;
+  font-size: 16px;
+}
+.postcardSeal {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background: var(--paper);
+  margin: -45px auto 0;
+  box-sizing: border-box;
+  padding: 6px;
+}
+.postcardSeal img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.journal .postcard h2 {
+  margin: 4px 0 0;
+}
+.postcard p {
+  margin: 6px 5% 18px;
+}
+.postcard .newsletter {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  width: min(90%, 368px);
+  margin: 0 auto;
+}
+.postcard .newsletter input {
+  min-width: 0;
+  background: #fffdf8;
+  border: 0;
+  border-radius: 12px 0 0 12px;
+  font: inherit;
+  padding: 0 14px;
+}
+.postcard .newsletter .subscribeButton {
+  color: #fffdf8;
+  background: #694f30;
+  margin: 0;
+  border: 5px solid #fffdf8;
+  border-radius: 12px;
+  box-shadow: -8px 0 #fffdf8;
+  padding: 0 18px;
+  min-height: 54px;
+}
+.postcard .newsletter input:focus-visible {
+  outline: 2px solid #896d42;
+  outline-offset: -4px;
+  z-index: 1;
+}
+.postcard .newsletter [role="status"] {
+  grid-column: 1/-1;
+}
+.postcardBase {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  margin-top: 26px;
+  border-top: 1px solid #75512d38;
+  padding: 12px 0;
+  color: #715a38;
+  font-size: 15px;
+}
+.postcardBase small {
+  justify-self: start;
+  font-size: inherit;
+}
+.postcardBase > a {
+  justify-self: end;
+}
+.postcardContact {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.postcard .journalSocial {
+  gap: 0;
+  font-size: 21px;
+}
+.postcard .journalSocial a {
+  display: grid;
+  place-items: center;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0;
+}
+@media (max-width: 720px) {
+  .postcard {
+    margin-top: 66px;
+  }
+  .postcardBase {
+    display: flex;
+    justify-content: center;
+    padding: 0;
+    margin-top: 14px;
+    border: 0;
+  }
+  .postcardBase small,
+  .postcardBase > a,
+  .postcardContact > a {
+    display: none;
+  }
+  .postcard .phoneFoot nav {
+    border-color: #75512d38;
+  }
+}
+.journal .postcard .subscribeButton:enabled:is(:hover, :focus-visible) {
+  background: #50391f;
+  color: #fffdf8;
 }

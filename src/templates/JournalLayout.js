@@ -2,7 +2,6 @@ import React, { useEffect, useRef, useState } from "react"
 import { graphql, useStaticQuery } from "gatsby"
 import { Header, Socials } from "./Journal"
 import Subscribe from "./Subscribe"
-import Footer from "./Footer"
 import { MobileActions, MobileFooter } from "./MobileNav"
 import "./../styling/mobile-nav.css"
 import "../styling/index.css"
@@ -105,13 +104,23 @@ export default function JournalLayout({ children }) {
         </div>
       </dialog>
       <main>{children}</main>
-      <section id="updates">
-        <div>{site.siteMetadata.description}</div>
-        <Socials />
+      <footer className="postcard" id="updates">
+        <div className="postcardSeal">
+          <img src={image.publicURL} alt="" />
+        </div>
+        <h2>postcards from clarity eats</h2>
+        <p>get new food and travel stories in your inbox.</p>
         <Subscribe />
-      </section>
-      <MobileFooter menu={mobileMenu} />
-      <Footer />
+        <div className="postcardBase">
+          <small>© clarity eats 2026</small>
+          <div className="postcardContact">
+            <Socials />
+            <a href="mailto:clarityeats@gmail.com">email me</a>
+          </div>
+          <a href="#journal-top">↑ back to top</a>
+        </div>
+        <MobileFooter menu={mobileMenu} />
+      </footer>
     </div>
   )
 }
