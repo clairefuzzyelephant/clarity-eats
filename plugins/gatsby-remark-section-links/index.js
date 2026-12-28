@@ -5,6 +5,35 @@ function headingText(node) {
   return (node.children || []).map(headingText).join("")
 }
 
+// Older posts use plain HTML headings, sometimes in a block with an image
+// or address. Split those heading lines out and preserve the surrounding HTML.
+function normalizeHtmlHeadings(node) {
+  if (node.type !== "html") return [node]
+
+  const sections = []
+  let offset = 0
+  const pattern = /^[ \t]*<h([23])>([^<>\r\n]+)<\/h\1>[ \t]*\r?$/gim
+  for (const match of node.value.matchAll(pattern)) {
+    const label = match[2].trim()
+    // Keep HTML with entity references intact instead of double-escaping it.
+    if (!label || /&(?:#\d+|#x[0-9a-f]+|[a-z][a-z0-9]+);/i.test(label)) continue
+
+    const before = node.value.slice(offset, match.index)
+    if (before.trim()) sections.push({ ...node, value: before })
+    sections.push({
+      type: "heading",
+      depth: Number(match[1]),
+      children: [{ type: "text", value: label }],
+    })
+    offset = match.index + match[0].length
+  }
+
+  if (!sections.length) return [node]
+  const after = node.value.slice(offset)
+  if (after.trim()) sections.push({ ...node, value: after })
+  return sections
+}
+
 module.exports = ({ markdownAST }) => {
   const usedIds = new Set()
 
@@ -31,7 +60,10 @@ module.exports = ({ markdownAST }) => {
         tabIndex: -1,
       }
     }
-    for (const child of node.children || []) visit(child)
+    if (node.children) {
+      node.children = node.children.flatMap(normalizeHtmlHeadings)
+      for (const child of node.children) visit(child)
+    }
   }
 
   visit(markdownAST)
