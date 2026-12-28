@@ -21,16 +21,21 @@ export default function TheBestOf() {
         <br />
         4. <a href="/chodanggol">cho dang gol</a>
         <br />
-        5. traveler
+        5. nai brother sauerkraut fish
         <br />
         <br />
-        <i>last updated April 3, 2026</i>
+        <i>last updated Dec 27, 2026</i>
       </article>
     </JournalLayout>
   )
 }
 
-
 export function Head({ location }) {
-  return <Seo path={location.pathname} title="faves" description="the best of nyc according to me. updated periodically." />
+  return (
+    <Seo
+      path={location.pathname}
+      title="faves"
+      description="the best of nyc according to me. updated periodically."
+    />
+  )
 }

@@ -6,10 +6,10 @@ export default function About() {
     <JournalLayout>
       <article className="journalPage">
         <h1>about</h1>
-        hello and welcome to my travel and food blog! i love trying foods in new
-        places, so i decided to make a blog out of it. this is still very much a
-        work in progress, but hopefully you'll find something of interest here
-        :) ☆
+        hello and welcome to my travel and food blog, clarity eats! i love
+        trying foods in new places, so i decided to make a blog out of it. this
+        is still very much a work in progress, but hopefully you'll find
+        something of interest here :) ☆
         <br />
         <br />
         (follow my{" "}
@@ -36,7 +36,12 @@ export default function About() {
   )
 }
 
-
 export function Head({ location }) {
-  return <Seo path={location.pathname} title="about" description="hello and welcome to my travel and food blog! i love trying foods in new places, so i decided to make a blog out of it." />
+  return (
+    <Seo
+      path={location.pathname}
+      title="about"
+      description="hello and welcome to my travel and food blog! i love trying foods in new places, so i decided to make a blog out of it."
+    />
+  )
 }
