@@ -77,6 +77,7 @@ export function Socials() {
 const places = [
   ["canada", "canada", -110, 55, -10, -17],
   ["sfba", "sf bay area", -122, 38, -23, -4],
+  ["hawaii", "hawaii", -158, 21.5, 0, 0],
   ["arcadia", "arcadia, ca", -118, 34, -10, 19],
   ["montana", "montana", -111, 46, 14, -1],
   ["nyc", "new york", -74, 41, 16, 9],
