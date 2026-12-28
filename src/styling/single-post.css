@@ -121,3 +121,93 @@
     font-size: 14px;
   }
 }
+
+.readingBody :is(h2, h3)[id] {
+  scroll-margin-top: 28px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  html:has(.readingLayout) {
+    scroll-behavior: smooth;
+  }
+}
+.readingTocDesktop {
+  padding-bottom: 22px;
+  margin-bottom: 24px;
+  border-bottom: var(--rule);
+}
+.readingTocDesktop:only-child {
+  border: 0;
+  padding-bottom: 0;
+  margin-bottom: 0;
+}
+.journal .readingTocDesktop h2 {
+  margin-bottom: 12px;
+}
+.readingTocLinks {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+.readingTocLinks a {
+  display: block;
+  padding: 5px 0;
+  font-size: 15px;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+.readingTocMobile {
+  display: none;
+}
+@media (min-width: 961px) and (min-height: 650px) {
+  .readingAside:has(.readingTocDesktop) {
+    max-height: calc(100vh - 64px);
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #cbbb9b transparent;
+  }
+}
+@media (max-width: 960px) {
+  .readingTocDesktop,
+  .readingAside:has(> .readingTocDesktop:only-child) {
+    display: none;
+  }
+  .readingTocMobile {
+    display: block;
+    background: #eee7d6;
+    border-radius: 10px;
+    margin: 20px 0 0;
+    padding: 0 16px;
+  }
+  .readingTocMobile summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 46px;
+    gap: 12px;
+    font: 19px "Share Tech Mono", monospace;
+    cursor: pointer;
+    list-style: none;
+  }
+  .readingTocMobile summary::-webkit-details-marker {
+    display: none;
+  }
+  .readingTocMobile summary::after {
+    content: "";
+    width: 8px;
+    height: 8px;
+    border-right: 2px solid #846f4e;
+    border-bottom: 2px solid #846f4e;
+    transform: translateY(-2px) rotate(45deg);
+  }
+  .readingTocMobile[open] summary::after {
+    transform: translateY(2px) rotate(225deg);
+  }
+  .readingTocMobile[open] nav {
+    border-top: var(--rule);
+    padding: 8px 0 12px;
+  }
+  .readingTocMobile .readingTocLinks a {
+    padding: 8px 0;
+    font-size: 16px;
+  }
+}

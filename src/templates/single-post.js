@@ -17,9 +17,25 @@ export function Head({ data: { markdownRemark: post } }) {
   )
 }
 
+function SectionLinks({ sections }) {
+  return (
+    <nav aria-label="Jump to a section">
+      <ul className="readingTocLinks">
+        {sections.map(section => (
+          <li key={section.id}>
+            <a href={"#" + encodeURIComponent(section.id)}>{section.value}</a>
+          </li>
+        ))}
+      </ul>
+    </nav>
+  )
+}
+
 export default function BlogPost({ data, pageContext }) {
   const { prev, next, related = [] } = pageContext
   const post = data.markdownRemark
+  const sections = post.headings.filter(section => section.id && section.value)
+  const showToc = sections.length >= 3
 
   const heading = post.frontmatter.title
     .replace(/「 +/g, "「\u00a0")
@@ -39,6 +55,12 @@ export default function BlogPost({ data, pageContext }) {
             <h1>{heading}</h1>
             <time>{post.frontmatter.date}</time>
           </header>
+          {showToc && (
+            <details className="readingTocMobile">
+              <summary>jump to...</summary>
+              <SectionLinks sections={sections} />
+            </details>
+          )}
           <div
             className="readingBody"
             dangerouslySetInnerHTML={{ __html: post.html }}
@@ -63,9 +85,15 @@ export default function BlogPost({ data, pageContext }) {
             )}
           </nav>
         </article>
-        {related.length > 0 && (
-          <aside className="readingAside" aria-label="Related stories">
-            <h2>keep exploring</h2>
+        {(showToc || related.length > 0) && (
+          <aside className="readingAside" aria-label="Article navigation">
+            {showToc && (
+              <section className="readingTocDesktop">
+                <h2>jump to...</h2>
+                <SectionLinks sections={sections} />
+              </section>
+            )}
+            {related.length > 0 && <h2>keep exploring</h2>}
             {related.map(slug => {
               const story = data.suggestions.nodes.find(
                 item => item.fields.slug === slug
@@ -116,6 +144,10 @@ export const query = graphql`
     }
     markdownRemark(fields: { slug: { eq: $slug } }) {
       html
+      headings {
+        id
+        value
+      }
       excerpt(pruneLength: 160)
       id
       frontmatter {

@@ -239,7 +239,7 @@ Waited 30 min in the rain but it was worth it. Quite solidly the best ramen I've
 
 ### 8. GYUKATSU Kyoto Katsugyu Tenjin Nishi-dori ★★☆☆☆
 
-I've never had gyukatsu before so I thought it was fine. Nothing crazy but it was cool that I got to cook the gyukatsu myself on a hot stone grill, and I thought the original gyukatsu tasted like what I'd expect.
+I've never had gyukatsu before so I thought it was fine. Nothing crazy but it was cool that I got to cook the gyukatsu myself on a hot stone grill, and I thought the original gyukatsu tasted like what I'd expect. Apparently it's supposed to be more tender and melt-in-your-mouth though, which it wasn't really, hence the lower rating.
 
 <div style="text-align: center;">
     <img
