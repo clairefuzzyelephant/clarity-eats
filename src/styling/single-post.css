@@ -126,7 +126,8 @@
   scroll-margin-top: 28px;
 }
 @media (prefers-reduced-motion: no-preference) {
-  html:has(.readingLayout) {
+  /* Animate section jumps while letting Gatsby reset scroll on page changes. */
+  html:has(.readingBody :is(h2, h3):target) {
     scroll-behavior: smooth;
   }
 }
