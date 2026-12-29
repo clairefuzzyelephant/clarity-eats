@@ -1,5 +1,6 @@
 ---
 title: 「 vancouver day 2 」 - capilano and curry
+seoTitle: "vancouver day 2: capilano bridge and curry cheese katsu"
 date: 2022-07-05
 featuredImage: ../../images/vancouverDay2/IMG_2350.jpg
 ---

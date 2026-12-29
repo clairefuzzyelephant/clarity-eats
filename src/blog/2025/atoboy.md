@@ -1,5 +1,6 @@
 ---
 title: 「 nyc foodie 」 - atoboy
+seoTitle: "atoboy nyc"
 date: 2025-10-27
 featuredImage: ../../images/nyc/atoboy_main.jpg
 ---

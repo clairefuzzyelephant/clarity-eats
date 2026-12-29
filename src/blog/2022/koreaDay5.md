@@ -1,5 +1,6 @@
 ---
 title: 「 seoul day 5 」 - coex, cats, and cafes
+seoTitle: "seoul day 5: coex mall, egg drop, and cat cafes"
 date: 2022-06-06
 featuredImage: ../../images/koreaDay5-6/IMG_0490.jpeg
 ---

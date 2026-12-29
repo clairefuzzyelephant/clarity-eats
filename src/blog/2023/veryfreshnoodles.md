@@ -1,5 +1,6 @@
 ---
 title: 「 nyc foodie 」 - very fresh noodles
+seoTitle: "very fresh noodles nyc"
 date: 2023-05-28
 featuredImage: ../../images/nyc/veryfreshnoodles.jpeg
 ---

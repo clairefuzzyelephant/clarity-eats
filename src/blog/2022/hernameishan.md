@@ -1,5 +1,6 @@
 ---
 title: 「 nyc foodie 」 - her name is han
+seoTitle: "her name is han nyc"
 date: 2022-12-12
 featuredImage: ../../images/nyc/hnih-ddeokkbokki.jpg
 ---

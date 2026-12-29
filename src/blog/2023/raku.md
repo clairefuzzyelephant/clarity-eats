@@ -1,5 +1,6 @@
 ---
 title: 「 nyc foodie 」 - raku
+seoTitle: "raku nyc"
 date: 2023-07-07
 featuredImage: ../../images/nyc/raku_tiger.jpeg
 ---

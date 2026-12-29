@@ -1,5 +1,6 @@
 ---
 title: 「 vancouver day 1 」 - soymilk, shopping, and sorbet
+seoTitle: "vancouver day 1: taiwanese breakfast and a bit of shopping"
 date: 2022-07-04
 featuredImage: ../../images/vancouverDay1/IMG_2216.jpg
 ---

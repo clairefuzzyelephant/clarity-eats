@@ -1,5 +1,6 @@
 ---
 title: 「 nyc foodie 」 - buvette
+seoTitle: "buvette nyc"
 date: 2025-02-27
 featuredImage: ../../images/nyc/buvette-exterior.jpg
 ---

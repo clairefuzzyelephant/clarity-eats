@@ -1,5 +1,6 @@
 ---
 title: 「 claire in shanghai 」 - the bund, baos, and boiling fish
+seoTitle: "first time in shanghai: the bund, baos, and boiling fish"
 date: 2026-07-06
 featuredImage: ../../images/asia-2026/cn/lailai-xlb.jpg
 ---

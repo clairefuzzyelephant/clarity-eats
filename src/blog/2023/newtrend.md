@@ -1,5 +1,6 @@
 ---
 title: 「 taiwan travel diary 」 - 新串 New Trend
+seoTitle: "new trend izakaya taipei"
 date: 2023-12-24
 featuredImage: ../../images/taiwan/newtrend-3.jpg
 ---

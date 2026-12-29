@@ -1,5 +1,6 @@
 ---
 title: 「 a weekend in dc 」 - genki izakaya
+seoTitle: "genki izakaya fairfax"
 date: 2023-08-05
 featuredImage: ../../images/other/genki_yakitori.jpg
 ---

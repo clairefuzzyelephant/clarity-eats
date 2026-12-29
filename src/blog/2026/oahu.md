@@ -1,5 +1,6 @@
 ---
 title: 「 claire in hawaii 」 - coffee, cowcow's, and chopped tuna
+seoTitle: "my first time in oahu: poke, coffee, and cowcow’s"
 date: 2026-12-27
 featuredImage: ../../images/hawaii/poke-sunset.jpg
 ---

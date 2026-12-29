@@ -1,5 +1,6 @@
 ---
 title: michelin-starred chef akira back @ spanish peaks
+seoTitle: "akira back at spanish peaks montana"
 date: 2023-02-15
 featuredImage: ../../images/other/ab_steak.jpg
 ---

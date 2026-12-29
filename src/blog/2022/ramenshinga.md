@@ -1,5 +1,6 @@
 ---
 title: 「 taiwan food diary 」 - ramen shinga (麵屋昕家)
+seoTitle: "ramen shinga taipei"
 date: 2022-08-16
 featuredImage: ../../images/taiwan/ramenshinga2.jpg
 ---

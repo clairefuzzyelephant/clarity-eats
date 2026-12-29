@@ -1,5 +1,6 @@
 ---
 title: 「 toronto day 2 」 - cafes, carbs, and cocktails
+seoTitle: "toronto day 2: taiwanese brunch, carbs, and cocktails"
 date: 2023-08-13
 featuredImage: ../../images/toronto/juicy_dumpling_food.jpeg
 ---

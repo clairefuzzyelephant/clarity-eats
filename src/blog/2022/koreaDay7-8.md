@@ -1,5 +1,6 @@
 ---
 title: 「 seoul day 7 & 8 」 - donuts, ddeokkbokki, and departures
+seoTitle: "seoul days 7 & 8: the secret garden and ikseondong eats"
 date: 2022-06-09
 featuredImage: ../../images/koreaDay7-8/IMG_1113.jpeg
 ---

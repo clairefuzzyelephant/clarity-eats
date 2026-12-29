@@ -1,5 +1,6 @@
 ---
 title: 「 nyc foodie 」 - NONONO
+seoTitle: "nonono nyc"
 date: 2023-02-11
 featuredImage: ../../images/nyc/nonono_chickenbreast.jpg
 ---

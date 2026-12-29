@@ -1,5 +1,6 @@
 ---
 title: 「 nyc foodie 」 - vert frais
+seoTitle: "vert frais long island city nyc"
 date: 2023-09-03
 featuredImage: ../../images/nyc/vertfrais_cover.jpg
 ---

@@ -1,5 +1,6 @@
 ---
 title: 「 vancouver days 3-5 」 - sunset beach, (maze)soba, and soybean soft-serve
+seoTitle: "vancouver days 3-5: granville island, mazesoba, and more"
 date: 2022-07-08
 featuredImage: ../../images/vancouverDay3-5/mazesoba.jpg
 ---

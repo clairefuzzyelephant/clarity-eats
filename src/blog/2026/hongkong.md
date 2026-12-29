@@ -1,5 +1,6 @@
 ---
 title: 「 claire in hong kong 」 - clay pot, cafes, and chagee
+seoTitle: "three days in hong kong: clay pot rice, cafes, and chagee"
 date: 2026-04-12
 featuredImage: ../../images/asia-2025/hk_kwan_kee_claypot.jpg
 ---

@@ -1,6 +1,6 @@
 ---
 title: 「 nyc foodie 」 - olle
-seoTitle: "olle in nyc (i guess i have to go back for the rice cakes)"
+seoTitle: "olle nyc"
 description: "I've been to olle twice now. They seem to do everything well, from naengmyeon to galbijjim to gukbap. But where were the rice cakes in the banchan this time?"
 date: 2023-08-19
 featuredImage: ../../images/nyc/olle_cover.jpg

@@ -1,5 +1,6 @@
 ---
 title: 「 claire in paris 」 - oysters, onions, and oui
+seoTitle: "back in paris for oysters, pastries, and french onion soup"
 date: 2025-07-06
 featuredImage: ../../images/europe/paris-onion-again.jpg
 ---

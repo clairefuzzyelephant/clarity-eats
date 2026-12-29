@@ -1,5 +1,6 @@
 ---
 title: 「 nyc foodie 」 - maison kintaro
+seoTitle: "maison kintaro nyc"
 date: 2023-07-25
 featuredImage: ../../images/nyc/maison_kintaro_cover.jpg
 ---

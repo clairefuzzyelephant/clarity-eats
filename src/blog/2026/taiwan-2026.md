@@ -1,5 +1,6 @@
 ---
 title: 「 taiwan travel diary 」 - 2026's new discoveries
+seoTitle: "taipei 2026: venturing beyond my usual food spots"
 date: 2026-07-03
 featuredImage: ../../images/asia-2026/tw/chicken_rice.jpg
 ---

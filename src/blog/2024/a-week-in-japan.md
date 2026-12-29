@@ -1,5 +1,6 @@
 ---
 title: 「 a week in japan 」 - the best, the worst, and the in-between
+seoTitle: "a week eating my way through tokyo, kyoto, nagoya, and nara"
 date: 2024-12-03
 featuredImage: ../../images/japan/sushi_tokyo_ten.jpg
 ---

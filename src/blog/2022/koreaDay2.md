@@ -1,5 +1,6 @@
 ---
 title: 「 seoul day 2 」 - kings, katsu, and karaoke
+seoTitle: "seoul day 2: hanbok at gyeongbokgung, katsu, and karaoke"
 date: 2022-06-03
 featuredImage: ../../images/koreaDay2/IMG_9609.jpg
 ---

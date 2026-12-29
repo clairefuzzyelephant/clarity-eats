@@ -1,5 +1,6 @@
 ---
 title: 「 taiwan travel diary 」 - 東湖家鄉小吃 Dōnghú Jiāxiāng Xiǎochī
+seoTitle: "donghu hometown small eats (東湖家鄉小吃) taipei"
 date: 2023-12-08
 featuredImage: ../../images/taiwan/donghu-home-2.jpg
 ---

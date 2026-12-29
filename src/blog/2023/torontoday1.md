@@ -1,5 +1,6 @@
 ---
 title: 「 niagara/toronto day 1 」 - boat cruises and bbq
+seoTitle: "niagara falls to toronto: boat cruises and bbq"
 date: 2023-08-12
 featuredImage: ../../images/toronto/gyubee_2.jpeg
 ---

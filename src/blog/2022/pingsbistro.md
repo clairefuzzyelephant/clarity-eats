@@ -1,6 +1,6 @@
 ---
 title: 「 sf food reviews 」 - ping's bistro
-seoTitle: "ping’s bistro in fremont, my family’s go-to for takeout"
+seoTitle: "ping’s bistro fremont"
 description: "My favorite thing to order at Ping's Bistro is the shredded cabbage with sliced pork. A vegetable dish? My favorite? At a Chinese restaurant? But hear me out..."
 date: 2022-07-12
 featuredImage: ../../images/bayArea/IMG_2806.jpg

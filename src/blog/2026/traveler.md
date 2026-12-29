@@ -1,5 +1,6 @@
 ---
 title: 「 taiwanese foodie 」 - gulp & traveler, nyc
+seoTitle: "gulp & traveler nyc"
 date: 2026-06-06
 featuredImage: ../../images/nyc/gulp_entrance.jpg
 ---

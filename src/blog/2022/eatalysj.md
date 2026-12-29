@@ -1,5 +1,6 @@
 ---
 title: 「 sf food reviews 」 - eataly silicon valley
+seoTitle: "eataly silicon valley"
 date: 2022-06-17
 featuredImage: ../../images/bayArea/IMG_1550.jpg
 ---

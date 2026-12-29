@@ -1,5 +1,6 @@
 ---
 title: 「 sf food reviews 」 - yuyake dandan izakaya
+seoTitle: "yuyake dandan izakaya stoneridge mall"
 date: 2022-06-18
 featuredImage: ../../images/bayArea/IMG_1562_cover.jpg
 ---

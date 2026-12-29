@@ -1,5 +1,6 @@
 ---
 title: 「 taiwan travel diary 」 - the best of taiwan...
+seoTitle: "my favorite places to eat and shop in taiwan"
 date: 2022-10-10
 featuredImage: ../../images/taiwan/dintaifung.jpg
 ---

@@ -1,5 +1,6 @@
 ---
 title: 「 nyc foodie 」 - antidote
+seoTitle: "antidote brooklyn nyc"
 date: 2025-02-28
 featuredImage: ../../images/nyc/antidote-egg-tofu.jpg
 ---

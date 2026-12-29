@@ -1,5 +1,6 @@
 ---
 title: 「 taiwanese foodie 」 - sinbala
+seoTitle: "sinbala arcadia"
 date: 2025-10-26
 featuredImage: ../../images/other/sinbala_1.jpg
 ---

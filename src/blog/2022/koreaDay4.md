@@ -1,5 +1,6 @@
 ---
 title: 「 seoul day 4 」 - gung-dong, gomango, and (dak)galbi
+seoTitle: "seoul day 4: touching grass, bossam, and gomango"
 date: 2022-06-05
 featuredImage: ../../images/koreaDay3-4/IMG_0322.jpg
 ---

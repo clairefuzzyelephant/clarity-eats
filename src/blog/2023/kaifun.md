@@ -1,5 +1,6 @@
 ---
 title: 「 taiwan travel diary 」 - 開飯川食堂 Kaifun Together
+seoTitle: "kaifun together kaohsiung"
 date: 2023-12-18
 featuredImage: ../../images/taiwan/kaifan-11.jpg
 ---

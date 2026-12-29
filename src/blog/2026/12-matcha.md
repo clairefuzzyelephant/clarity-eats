@@ -1,5 +1,6 @@
 ---
 title: 「 nyc foodie 」 - 12 matcha
+seoTitle: "12 matcha nyc"
 date: 2026-06-05
 featuredImage: ../../images/nyc/12-matcha.jpg
 ---

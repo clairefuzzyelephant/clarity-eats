@@ -1,5 +1,6 @@
 ---
 title: 「 nyc foodie 」 - cafe china
+seoTitle: "cafe china nyc"
 date: 2023-02-05
 featuredImage: ../../images/nyc/cafechina_duck.jpg
 ---

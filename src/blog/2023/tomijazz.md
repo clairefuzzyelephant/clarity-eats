@@ -1,5 +1,6 @@
 ---
 title: 「 nyc foodie 」 - tomi jazz
+seoTitle: "tomi jazz nyc"
 date: 2023-11-12
 featuredImage: ../../images/nyc/tomi-3.jpg
 ---

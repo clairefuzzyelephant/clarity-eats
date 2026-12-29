@@ -1,5 +1,6 @@
 ---
 title: 「 nyc foodie 」 - szechuan mountain house
+seoTitle: "szechuan mountain house nyc"
 date: 2022-11-14
 featuredImage: ../../images/nyc/mountainhouse-fish.jpg
 ---

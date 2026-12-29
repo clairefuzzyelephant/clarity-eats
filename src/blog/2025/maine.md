@@ -1,5 +1,6 @@
 ---
 title: 「 east coast adventures 」 - the best of portland, maine
+seoTitle: "four days of eating in portland, maine: would i go back?"
 date: 2025-07-07
 featuredImage: ../../images/other/maine-crispygai.jpg
 ---

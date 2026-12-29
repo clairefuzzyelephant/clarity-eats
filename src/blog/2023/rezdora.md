@@ -1,6 +1,6 @@
 ---
 title: 「 nyc foodie 」 - rezdora
-seoTitle: "finally got a reservation at rezdora in nyc"
+seoTitle: "rezdora nyc"
 description: "After multiple nights of trying, I finally snatched a reservation for an early Friday evening... a whole month in advance. Was the pasta worth it?"
 date: 2023-03-31
 featuredImage: ../../images/nyc/rezdora_all.jpg

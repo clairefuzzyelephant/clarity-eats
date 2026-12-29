@@ -1,5 +1,6 @@
 ---
 title: 「 seoul day 3 」 - bibimbap, bingsu, and... basil?
+seoTitle: "seoul day 3: studio ghibli, bibimbap, and bingsu"
 date: 2022-06-04
 featuredImage: ../../images/koreaDay3-4/IMG_0083.jpg
 ---

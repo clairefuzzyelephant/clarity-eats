@@ -1,6 +1,6 @@
 ---
 title: 「 nyc foodie 」 - udon st. marks
-seoTitle: "udon st. marks, my go-to for comfort food in nyc"
+seoTitle: "udon st. marks nyc"
 description: "Next in the udon series, I present to you Udon St. Marks, my ultimate, go-to, number-one-in-my-heart comfort food udon restaurant."
 date: 2023-07-15
 featuredImage: ../../images/nyc/udonstmarks_niku.jpg

@@ -1,5 +1,6 @@
 ---
 title: 「 claire in spain 」 - bites of barcelona
+seoTitle: "eating my way through barcelona (it surpassed expectations)"
 date: 2025-03-24
 featuredImage: ../../images/europe/barcelona-paella.jpg
 ---

@@ -1,5 +1,6 @@
 ---
 title: 「 nyc foodie 」 - izakaya toribar
+seoTitle: "izakaya toribar nyc"
 date: 2023-09-17
 featuredImage: ../../images/nyc/toribar_momo_negima.jpg
 ---

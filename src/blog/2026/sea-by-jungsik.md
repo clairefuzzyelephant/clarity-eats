@@ -1,5 +1,6 @@
 ---
 title: 「 nyc foodie 」 - SEA by jungsik
+seoTitle: "sea by jungsik nyc"
 date: 2026-06-13
 featuredImage: ../../images/nyc/sea_pork_belly.jpg
 ---

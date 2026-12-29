@@ -1,5 +1,6 @@
 ---
 title: 「 taiwan travel diary 」 - 東引快刀手 (Dōngyǐn Kuàidāoshǒu)
+seoTitle: "dongyin kuaidaoshou (東引快刀手) taipei"
 date: 2023-11-30
 featuredImage: ../../images/taiwan/neihu-noodle-1.jpg
 ---

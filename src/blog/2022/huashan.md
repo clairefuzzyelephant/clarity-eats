@@ -1,5 +1,6 @@
 ---
 title: 「 taiwan travel diary 」 - huashan 1914 creative park (華山1914文化創意產業園區)
+seoTitle: "huashan 1914 creative park in taipei, aka etsy in real life"
 date: 2022-08-29
 featuredImage: ../../images/taiwan/huashan_store.jpg
 ---

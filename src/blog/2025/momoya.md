@@ -1,5 +1,6 @@
 ---
 title: 「 nyc foodie 」 - momoya soho
+seoTitle: "momoya soho nyc"
 date: 2025-10-26
 featuredImage: ../../images/nyc/momoya_soho.jpg
 ---

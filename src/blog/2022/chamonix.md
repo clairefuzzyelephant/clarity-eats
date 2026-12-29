@@ -1,5 +1,6 @@
 ---
 title: 「 taiwan food diary 」 - chamonix (夏慕尼)
+seoTitle: "chamonix taipei"
 date: 2022-08-27
 featuredImage: ../../images/taiwan/chamonix_soup.jpg
 ---

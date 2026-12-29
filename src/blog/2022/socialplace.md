@@ -1,5 +1,6 @@
 ---
 title: 「 taiwan travel diary 」 - SocialPlace 唐點小聚
+seoTitle: "socialplace taipei"
 date: 2022-09-04
 featuredImage: ../../images/taiwan/socialplace-pig.jpg
 ---

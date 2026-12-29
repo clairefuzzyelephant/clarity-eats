@@ -1,5 +1,6 @@
 ---
 title: 「 nyc foodie 」 - cho dang gol
+seoTitle: "cho dang gol nyc"
 date: 2022-11-06
 featuredImage: ../../images/nyc/cdg-bossam-kfc.jpg
 ---

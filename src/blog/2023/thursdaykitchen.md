@@ -1,5 +1,6 @@
 ---
 title: 「 nyc foodie 」 - thursday kitchen
+seoTitle: "thursday kitchen nyc"
 date: 2023-01-25
 featuredImage: ../../images/nyc/thursdaykitchen-taco.jpg
 ---

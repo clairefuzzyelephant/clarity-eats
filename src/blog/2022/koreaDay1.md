@@ -1,5 +1,6 @@
 ---
 title: 「 seoul day 1 」 - korea, kyobo, and kbbq
+seoTitle: "seoul day 1: rice burgers, kyobo, and korean bbq"
 date: 2022-06-02
 featuredImage: ../../images/koreaDay1/IMG_9527_halved.jpg
 ---

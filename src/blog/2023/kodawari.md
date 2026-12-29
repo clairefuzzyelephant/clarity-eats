@@ -1,5 +1,6 @@
 ---
 title: 「 claire in paris 」 - kodawari ramen
+seoTitle: "kodawari ramen paris"
 date: 2023-04-13
 featuredImage: ../../images/other/kodawari_paitan.jpg
 ---

@@ -1,5 +1,6 @@
 ---
 title: 「 nyc foodie 」 - uluh
+seoTitle: "uluh nyc"
 date: 2023-06-26
 featuredImage: ../../images/nyc/uluh_laziji.jpg
 ---

@@ -1,5 +1,6 @@
 ---
 title: 「 nyc foodie 」 - konban
+seoTitle: "konban nyc"
 date: 2025-08-10
 featuredImage: ../../images/nyc/konban_ebi_katsu.jpg
 ---

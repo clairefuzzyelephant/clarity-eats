@@ -1,5 +1,6 @@
 ---
 title: 「 claire in spain 」 - seville & madrid
+seoTitle: "eating my way through seville and madrid, from worst to best"
 date: 2026-06-07
 featuredImage: ../../images/europe/arroceria_paella.jpg
 ---

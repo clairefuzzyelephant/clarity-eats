@@ -1,5 +1,6 @@
 ---
 title: 「 sf food reviews 」 - brian black tea
+seoTitle: "brian black tea fremont"
 date: 2022-07-26
 featuredImage: ../../images/bayArea/IMG_3054.jpg
 ---

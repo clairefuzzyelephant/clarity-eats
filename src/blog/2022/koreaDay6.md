@@ -1,5 +1,6 @@
 ---
 title: 「 seoul day 6 」 - noodles and namsan seoul tower
+seoTitle: "seoul day 6: itaewon, noodles, and namsan tower"
 date: 2022-06-07
 featuredImage: ../../images/koreaDay5-6/namsan_view.jpg
 ---

@@ -1,5 +1,6 @@
 ---
 title: 「 taiwan travel diary 」 - the 2025 taiwan recap
+seoTitle: "back in taipei in 2025: comfort foods and a few new finds"
 date: 2026-04-03
 featuredImage: ../../images/asia-2025/inparadise_seafood.jpg
 ---

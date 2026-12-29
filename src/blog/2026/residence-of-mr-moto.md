@@ -1,5 +1,6 @@
 ---
 title: 「 nyc foodie 」 - the residence of mr. moto
+seoTitle: "the residence of mr. moto nyc"
 date: 2026-12-26
 featuredImage: ../../images/nyc/mr-moto-signature.jpg
 ---

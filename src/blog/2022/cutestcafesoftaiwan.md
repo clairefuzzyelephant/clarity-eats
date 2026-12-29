@@ -1,5 +1,6 @@
 ---
 title: 「 taiwan travel diary 」 - the cutest cafes of taipei
+seoTitle: "cafe-hunting in taipei: some of my cutest finds"
 date: 2022-10-06
 featuredImage: ../../images/taiwan/2coffeestudio.jpg
 ---

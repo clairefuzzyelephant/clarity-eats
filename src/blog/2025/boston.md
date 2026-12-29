@@ -1,5 +1,6 @@
 ---
 title: 「 a taste of home 」 - a brief homage to boston
+seoTitle: "back in boston for a little udon and a lot of nostalgia"
 date: 2025-03-09
 featuredImage: ../../images/other/yume-ga-arukara.jpg
 ---

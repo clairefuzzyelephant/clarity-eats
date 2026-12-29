@@ -1,5 +1,6 @@
 ---
 title: 「 mind and seoul 」 - the best vibes of my second trip to korea
+seoTitle: "back in seoul: old favorites and new food discoveries"
 date: 2025-01-18
 featuredImage: ../../images/korea/bukchon_hanok.jpg
 ---

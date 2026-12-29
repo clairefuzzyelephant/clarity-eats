@@ -1,5 +1,6 @@
 ---
 title: 「 toronto day 3 」 - bread, boba, and beef noodles
+seoTitle: "toronto day 3: egg club, boba, and beef noodles"
 date: 2023-08-14
 featuredImage: ../../images/toronto/egg_club.jpeg
 ---

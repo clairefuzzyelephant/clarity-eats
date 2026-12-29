@@ -1,5 +1,6 @@
 ---
 title: 「 a week in japan 」 - road tripping, ramen, and ryokans
+seoTitle: "a week road-tripping (and eating) through kyushu, japan"
 date: 2026-08-26
 featuredImage: ../../images/asia-2026/jp/shin-shin.jpg
 ---
